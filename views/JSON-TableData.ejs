@@ -1,0 +1,36 @@
+<!-- 12-08-26 -->
+
+<form action="/createData">
+    Name = <input type="text" name="name" id="">
+    <br><br>
+    Surname = <input type="text" name="surname" id="">
+    <br><br>
+    Age = <input type="text" name="age" id="">
+    <br><br>
+    submit = <input type="submit" name="" id="">
+</form>
+
+<table border="1">
+    <tr>
+        <td>NAME</td>
+        <td>SURNAME</td>
+        <td>AGE</td>
+        <td>DELETE</td>
+    </tr>
+    <%
+        arr.map((i, index) =>{
+    %>
+            <tr>
+                <td><%= i.name %></td>
+                <td><%= i.surname%></td>
+                <td><%= i.age%></td>
+                <td>
+                    <!-- Params---PASS -->
+                     <button><a href="/deleteData/<%= index%>">DELETE</a></button>
+                </td>
+            </tr>
+    <%
+        })
+    %>
+</table>
+

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Women's Collection</title>
+    <style>
+           /* Main Category Box */
+        .collection-box {
+            width: 95%;
+            margin: 30px auto;
+            padding: 25px;
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 12px;
+        }
+
+        /* Category Heading */
+        .collection-title {
+            background-color: lightcoral;
+            color: rgb(255, 255, 255);
+            /* width: fit-content; */
+            margin: 10px auto;
+            padding: 1%;
+            /* text-align: center; */
+            border-radius: 8px;
+        }
+
+        .product-container {
+            display: flex;
+            justify-content: center;
+            gap: 150px;
+            flex-wrap: wrap;
+        }
+
+        /* Product Card */
+        .product-card {
+            width: 200px;
+            padding: 12px;
+            background: white;
+            margin-top: 50px;
+            border: 1px solid rgb(252, 212, 212);
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgb(245, 179, 179);
+        }
+        .product-card:hover{
+            transform: scale(1.1);
+            transition: 0.8s;
+        }
+        .product-card img {
+            width: 100%;
+            height: 230px;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+
+        /* Product Name */
+        .product-name {
+            font-size: 18px;
+            font-weight: 900;
+            margin: 12px 0 7px;
+            color: rgb(238, 115, 115);
+        }
+
+        /* Price */
+        .product-price {
+            font-size: 16px;
+            font-weight: 900;
+            margin-bottom: 12px;
+            color: rgb(238, 115, 115);
+
+        }
+
+        /* Buy Button */
+        .buy-btn {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 6px;
+            background: white;
+            color: lightcoral;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        .buy-btn:hover {
+            background: lightcoral;
+            color: white;
+            transition: 0.6s;
+        }
+    </style>
+        
+</head>
+<body>
+          <!-- ================= CLOTHS ================= -->
+
+    <div class="collection-box">
+
+        <h1 class="collection-title">
+            Women's Cloth Collection
+        </h1>
+
+        <div class="product-container">
+
+            <div class="product-card">
+                <img src="/saree1.jpg">
+                <div class="product-name">Banarasi Saree</div>
+                <div class="product-price">₹1,999</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+
+            <div class="product-card">
+                <img src="/saree2.jpg">
+                <div class="product-name">Silk Saree</div>
+                <div class="product-price">₹2,499</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+
+            <div class="product-card">
+                <img src="/saree3.jpg">
+                <div class="product-name">Designer Saree</div>
+                <div class="product-price">₹2,999</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+
+            <div class="product-card">
+                <img src="/saree4.jpg">
+                <div class="product-name">Cotton Saree</div>
+                <div class="product-price">₹1,499</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+
+            <div class="product-card">
+                <img src="/saree5.jpg">
+                <div class="product-name">Wedding Saree</div>
+                <div class="product-price">₹3,499</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Earring Collection -->
+      <div class="collection-box">
+
+        <h1 class="collection-title">
+            Earrings Collection
+        </h1>
+
+        <div class="product-container">
+
+            <div class="product-card">
+                <img src="/zumkha1.jpg">
+                <div class="product-name">Gold Jhumka</div>
+                <div class="product-price">₹799</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+
+            <div class="product-card">
+                <img src="/zumkha2.jpg">
+                <div class="product-name">Silver Jhumka</div>
+                <div class="product-price">₹699</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+
+            <div class="product-card">
+                <img src="/zumkha3.jpg">
+                <div class="product-name">Designer zumkha</div>
+                <div class="product-price">₹999</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+
+            <div class="product-card">
+                <img src="/zumkha4.jpg">
+                <div class="product-name">Pearl zumkha</div>
+                <div class="product-price">₹899</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+
+            <div class="product-card">
+                <img src="/zumkha5.jpg">
+                <div class="product-name">Party Earring</div>
+                <div class="product-price">₹1,099</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footware Collection -->
+     <div class="collection-box">
+
+        <h1 class="collection-title">
+            Shoes Collection
+        </h1>
+
+        <div class="product-container">
+
+            <div class="product-card">
+                <img src="/shoes1.jpg">
+                <div class="product-name">Casual Shoes</div>
+                <div class="product-price">₹1,299</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+
+            <div class="product-card">
+                <img src="/shoes2.jpg">
+                <div class="product-name">Party Shoes</div>
+                <div class="product-price">₹1,599</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+
+            <div class="product-card">
+                <img src="/shoes3.jpg">
+                <div class="product-name">Fashion Shoes</div>
+                <div class="product-price">₹1,899</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+
+            <div class="product-card">
+                <img src="/shoes4.jpg">
+                <div class="product-name">Heels</div>
+                <div class="product-price">₹1,499</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+
+            <div class="product-card">
+                <img src="/shoes5.jpg">
+                <div class="product-name">Designer Shoes</div>
+                <div class="product-price">₹2s,199</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bangless Collection-->
+     <div class="collection-box">
+
+        <h1 class="collection-title">
+            Bangles Collection
+        </h1>
+
+        <div class="product-container">
+
+            <div class="product-card">
+                <img src="/bangless1.jpg">
+                <div class="product-name">Gold Bangles</div>
+                <div class="product-price">₹1,299</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+
+            <div class="product-card">
+                <img src="/bangless2.jpg">
+                <div class="product-name">Diamond Bangles</div>
+                <div class="product-price">₹1,799</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+
+            <div class="product-card">
+                <img src="/bangless3.jpg">
+                <div class="product-name">Designer Bangles</div>
+                <div class="product-price">₹999</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+
+            <div class="product-card">
+                <img src="/bangless4.jpg">
+                <div class="product-name">Bridal Bangles</div>
+                <div class="product-price">₹1,499</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+
+            <div class="product-card">
+                <img src="/bangless5.jpg">
+                <div class="product-name">Party Bangles</div>
+                <div class="product-price">₹899</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Necless Collection -->
+     <div class="collection-box">
+        <h1 class="collection-title">
+            Necklace Collection
+        </h1>
+
+        <div class="product-container">
+
+            <div class="product-card">
+                <img src="/necless1.jpg">
+                <div class="product-name">Gold Necklace</div>
+                <div class="product-price">₹2,999</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+
+            <div class="product-card">
+                <img src="/necless2.jpg">
+                <div class="product-name">Pearl Necklace</div>
+                <div class="product-price">₹1,999</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+
+            <div class="product-card">
+                <img src="/necless3.jpg">
+                <div class="product-name">Designer Necklace</div>
+                <div class="product-price">₹2,499</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+
+            <div class="product-card">
+                <img src="/necless4.jpg">
+                <div class="product-name">Bridal Necklace</div>
+                <div class="product-price">₹3,499</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+
+            <div class="product-card">
+                <img src="/necless5.jpg">
+                <div class="product-name">Party Necklace</div>
+                <div class="product-price">₹2,199</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

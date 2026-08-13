@@ -1,0 +1,18 @@
+<h1>Student Result</h1>
+
+<% data.forEach((student) => { %>
+
+    <h2>Name: <%= student.name %></h2>
+
+    <p>Subject 1: <%= student.s1 %></p>
+    <p>Subject 2: <%= student.s2 %></p>
+    <p>Subject 3: <%= student.s3 %></p>
+
+    <p>
+        Total:
+        <%= student.s1 + student.s2 + student.s3 %>
+    </p>
+
+ 
+
+<% }) %>
