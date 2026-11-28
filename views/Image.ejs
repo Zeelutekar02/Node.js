@@ -1,0 +1,85 @@
+<!-- 13-08-2026 -->
+<form action="/createData">
+
+    Name =
+    <input
+        type="text"
+        name="name"
+        value="<%= editData ? editData.name : '' %>"
+    >
+
+    <br><br>
+
+    Flower =
+    <input
+        type="text"
+        name="flower"
+        value="<%= editData ? editData.flower : '' %>"
+    >
+
+    <br><br>
+
+    Image URL =
+        <input 
+            type="text" 
+            name="image"
+            value="<%= editData ? editData.image : '' %>"
+        >
+
+    <br><br>
+    <input
+        type="submit"
+        value="<%= editData ? 'UPDATE' : 'SUBMIT' %>"
+    >
+
+</form>
+
+<br>
+
+<table border="1">
+
+    <tr>
+        <td>NAME</td>
+        <td>FLOWER</td>
+        <td>IMAGE</td>
+        <td>UPDATE</td>
+        <td>DELETE</td>
+    </tr>
+
+    <%
+        arr.map((i, index) => {
+    %>
+
+        <tr>
+
+            <td>
+                <%= i.name %>
+            </td>
+
+            <td>
+                <%= i.flower %>
+            </td>
+            
+            <td>
+            <img src="<%= i.image %>" width="150" height="150">
+            </td>
+            <td>
+                <button>
+                    <a href="/editData?editId=<%= index %>">
+                        UPDATE
+                    </a>
+                </button>
+            </td>
+            <td>
+                <button>
+                    <a href="/deleteData/<%= index %>">
+                        DELETE
+                    </a>
+                </button>
+            </td>
+        </tr>
+    <%
+        })
+    %>
+
+</table>

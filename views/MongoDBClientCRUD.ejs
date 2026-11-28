@@ -1,0 +1,37 @@
+<form action="/createData">
+    Name = <input type="text" name="name" id="">
+    <br><br>
+    Surname = <input type="text" name="surname" id="">
+    <br><br>
+    Age = <input type="text" name="age" id="">
+    <br><br>
+    PhoneNo = <input type="text" name="phoneno" id="">
+    <br><br>
+    EmailId = <input type="text" name="emailid" id="">
+    <br><br>
+    Submit = <input type="Submit" name="" id="">
+    <br><br>
+</form>
+
+<table border="1">
+    <tr>
+        <td>NAME</td>
+        <td>SURNAME</td>
+        <td>AGE</td>
+        <td>PHONE-NO</td>
+        <td>EMAIL-ID</td>
+    </tr>
+    <%
+        data.map((i, index) =>{
+            %>
+                <tr>
+                    <td><%= i.name %></td>
+                    <td><%= i.surname %></td>
+                    <td><%= i.age %></td>
+                    <td><%= i.phoneno %></td>
+                    <td><%= i.emailid %></td>
+                </tr>
+            <%
+        })
+    %>
+</table>

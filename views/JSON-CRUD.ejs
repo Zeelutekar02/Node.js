@@ -1,0 +1,36 @@
+<!-- 13-08-26 -->
+
+<form action="/createData">
+    name = <input type="text" name="name" id="" value="<%= (editData) ? editData.name : "" %>">
+    <br><br>
+    age = <input type="text" name="age" id="" value="<%= (editData) ? editData.age : "" %>">
+    <br><br>
+    submit = <input type="submit" name="" id="">
+</form>
+
+<table border="1">
+    <tr>
+        <td>NAME</td>
+        <td>AGE</td>
+        <td>UPDATE</td>
+        <td>DELETE</td>
+    </tr>
+    <%
+        arr.map((i, index) =>{
+    %>
+            <tr>
+                <td><%= i.name %></td>
+                <td><%= i.age %></td>
+                <td>
+                    <!-- PARAMS -->
+                     <button><a href="/deleteData/<%= index %>">DELETE</a></button>
+                </td>
+                <td>
+                    <!-- QUERY -->
+                     <button><a href="/editData?editId=<%= index %>">UPDATE</a></button>
+                </td>
+            </tr>
+    <%
+        })
+    %>
+</table>

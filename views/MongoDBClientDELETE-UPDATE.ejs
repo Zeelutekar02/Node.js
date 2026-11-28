@@ -1,0 +1,46 @@
+<form action="/createData">
+    <input type="hidden" name="id" id="" value="<%= (userData) ? userData._id : "" %>">
+    Name = <input type="text" name="name" id="" value="<%= (userData) ? userData.name :"" %>">
+    <br><br>
+    Surname = <input type="text" name="surname" id="" value="<%= (userData) ? userData.surname :"" %>">
+    <br><br>
+    Age = <input type="text" name="age" id="" value="<%= (userData) ? userData.age :"" %>">
+    <br><br>
+    Email-ID = <input type="text" name="emailid" id="" value="<%= (userData) ? userData.emailid :"" %>">
+    <br><br>
+    Phone-NO = <input type="text" name="phoneno" id="" value="<%= (userData) ? userData.phoneno :"" %>">
+    <br><br>
+    
+    Submit = <input type="submit" name="" id="">
+</form>
+
+<table border="1">
+    <tr>
+        <td>NAME</td>
+        <td>SURNAME</td>
+        <td>AGE</td>
+        <td>EMAIL-ID</td>
+        <td>PHONE-NO</td>
+        <td>UPDATE</td>
+        <td>DELETE</td>
+    </tr>
+    <%
+        data.map((i, index) =>{
+            %>
+                <tr>
+                    <td><%= i.name %></td>
+                    <td><%= i.surname %></td>
+                    <td><%= i.age %></td>
+                    <td><%= i.emailid %></td>
+                    <td><%= i.phoneno %></td>
+                    <td>
+                        <button><a href="/editData/<%= i._id %>">UPDATE</a></button>
+                    </td>
+                    <td>
+                        <button><a href="/deleteData/<%= i._id %>">DELETE</a></button>
+                    </td>
+                </tr>
+            <%
+        })
+    %>
+</table>

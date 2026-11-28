@@ -5,17 +5,17 @@
   "license": "ISC",
   "author": "",
   "type": "commonjs",
-  "main": "index.js",
-
   "dependencies": {
     "ejs": "^6.0.1",
     "express": "^5.2.1",
+    "jade": "^1.11.0",
+    "mongodb": "^7.6.0",
+    "mongoose": "^9.10.2",
+    "mysql": "^2.18.1",
     "nodemon": "^3.1.14"
   },
-  
- "scripts": {
-    "start" : "nodemon JSON-TableData.js",
+  "scripts": {
+    "start": "nodemon expressgenerator/demo.js",
     "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "devDependencies": {}
+  }
 }
